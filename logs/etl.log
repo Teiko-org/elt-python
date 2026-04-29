@@ -1,0 +1,1224 @@
+2026-04-07 21:16:17 | INFO     | ============================================================
+2026-04-07 21:16:17 | INFO     | FASE 1 — EXTRAÇÃO
+2026-04-07 21:16:17 | INFO     | ============================================================
+2026-04-07 21:16:17 | INFO     |   ✓ massas.csv: 10 linhas x 3 colunas
+2026-04-07 21:16:17 | INFO     |   ✓ coberturas.csv: 6 linhas x 3 colunas
+2026-04-07 21:16:17 | INFO     |   ✓ recheios_unitarios.csv: 19 linhas x 4 colunas
+2026-04-07 21:16:17 | INFO     |   ✓ produtos_fornada.csv: 8 linhas x 5 colunas
+2026-04-07 21:16:17 | INFO     |   ✓ enderecos.csv: 180 linhas x 11 colunas
+2026-04-07 21:16:17 | INFO     |   ✓ usuarios.xlsx: 126 linhas x 8 colunas
+2026-04-07 21:16:18 | INFO     |   ✓ pedidos_bolo.xlsx: 515 linhas x 20 colunas
+2026-04-07 21:16:18 | INFO     |   ✓ pedidos_fornada.xlsx: 206 linhas x 16 colunas
+2026-04-07 21:16:18 | INFO     | 
+Total de fontes extraídas: 8
+2026-04-07 21:16:18 | INFO     | 
+============================================================
+2026-04-07 21:16:18 | INFO     | FASE 2 — TRANSFORMAÇÃO
+2026-04-07 21:16:18 | INFO     | ============================================================
+2026-04-07 21:16:18 | INFO     | 
+--- Transformando catálogos ---
+2026-04-07 21:16:18 | INFO     |   ✓ massa: 10 registros limpos
+2026-04-07 21:16:18 | INFO     |   ✓ cobertura: 6 registros limpos
+2026-04-07 21:16:18 | INFO     |   ✓ recheio_unitario: 19 registros limpos
+2026-04-07 21:16:18 | INFO     |   ✓ produto_fornada: 8 registros limpos
+2026-04-07 21:16:18 | INFO     | 
+--- Gerando dados fixos (decoração, adicionais, recheios exclusivos) ---
+2026-04-07 21:16:18 | INFO     |   ✓ decoracao: 4 registros
+2026-04-07 21:16:18 | INFO     |   ✓ adicional: 10 registros
+2026-04-07 21:16:18 | INFO     |   ✓ adicional_decoracao: 16 registros
+2026-04-07 21:16:18 | INFO     |   ✓ recheio_exclusivo: 3 registros
+2026-04-07 21:16:18 | INFO     |   ✓ imagem_decoracao: 4 registros
+2026-04-07 21:16:18 | INFO     |   ✓ imagem_produto_fornada: 8 registros
+2026-04-07 21:16:18 | INFO     | 
+--- Transformando usuários ---
+2026-04-07 21:16:18 | INFO     |   ⚠ 6 duplicatas removidas de usuarios
+2026-04-07 21:16:18 | INFO     |   ✓ usuario: 120 registros limpos
+2026-04-07 21:16:18 | INFO     | 
+--- Transformando endereços ---
+2026-04-07 21:16:18 | INFO     |   ✓ endereco: 180 registros limpos
+2026-04-07 21:16:18 | INFO     | 
+--- Transformando e decompondo pedidos de bolo ---
+2026-04-07 21:16:18 | INFO     |   ⚠ 15 duplicatas removidas de pedidos_bolo
+2026-04-07 21:16:18 | INFO     |   ✓ recheio_pedido: 500 registros
+2026-04-07 21:16:18 | INFO     |   ✓ bolo: 500 registros
+2026-04-07 21:16:18 | INFO     |   ✓ pedido_bolo: 500 registros
+2026-04-07 21:16:18 | INFO     | 
+--- Transformando e decompondo pedidos de fornada ---
+2026-04-07 21:16:18 | INFO     |   ⚠ 6 duplicatas removidas de pedidos_fornada
+2026-04-07 21:16:18 | INFO     |   ✓ fornada: 49 períodos
+2026-04-07 21:16:18 | INFO     |   ✓ fornada_da_vez: 159 combinações
+2026-04-07 21:16:18 | INFO     |   ✓ pedido_fornada: 200 registros
+2026-04-07 21:16:18 | INFO     | 
+--- Gerando resumo de pedidos ---
+2026-04-07 21:16:18 | INFO     |   ✓ resumo_pedido: 700 registros
+2026-04-07 21:16:18 | INFO     | 
+--- Resumo da transformação ---
+2026-04-07 21:16:18 | INFO     | Total de registros transformados: 2996
+2026-04-29 02:07:47 | INFO     | ╔══════════════════════════════════════════════════════════╗
+2026-04-29 02:07:47 | INFO     | ║   ETL PIPELINE — Confeitaria Carambolo | Banco teiko      ║
+2026-04-29 02:07:47 | INFO     | ╚══════════════════════════════════════════════════════════╝
+2026-04-29 02:07:47 | INFO     | Início: 2026-04-29 02:07:47
+2026-04-29 02:07:47 | INFO     | Database: teiko@localhost:3306
+2026-04-29 02:07:47 | INFO     | ============================================================
+2026-04-29 02:07:47 | INFO     | FASE 1 — EXTRAÇÃO
+2026-04-29 02:07:47 | INFO     | ============================================================
+2026-04-29 02:07:47 | INFO     |   ✓ massas.csv: 10 linhas x 3 colunas
+2026-04-29 02:07:47 | INFO     |   ✓ coberturas.csv: 6 linhas x 3 colunas
+2026-04-29 02:07:48 | INFO     |   ✓ recheios_unitarios.csv: 19 linhas x 4 colunas
+2026-04-29 02:07:48 | INFO     |   ✓ produtos_fornada.csv: 8 linhas x 5 colunas
+2026-04-29 02:07:48 | INFO     |   ✓ enderecos.csv: 180 linhas x 11 colunas
+2026-04-29 02:07:48 | INFO     |   ✓ usuarios.xlsx: 126 linhas x 8 colunas
+2026-04-29 02:07:48 | INFO     |   ✓ pedidos_bolo.xlsx: 515 linhas x 20 colunas
+2026-04-29 02:07:48 | INFO     |   ✓ pedidos_fornada.xlsx: 206 linhas x 16 colunas
+2026-04-29 02:07:48 | INFO     | 
+Total de fontes extraídas: 8
+2026-04-29 02:07:48 | INFO     | 
+============================================================
+2026-04-29 02:07:48 | INFO     | FASE 2 — TRANSFORMAÇÃO
+2026-04-29 02:07:48 | INFO     | ============================================================
+2026-04-29 02:07:48 | INFO     | 
+--- Transformando catálogos ---
+2026-04-29 02:07:48 | INFO     |   ✓ massa: 10 registros limpos
+2026-04-29 02:07:48 | INFO     |   ✓ cobertura: 6 registros limpos
+2026-04-29 02:07:48 | INFO     |   ✓ recheio_unitario: 19 registros limpos
+2026-04-29 02:07:48 | INFO     |   ✓ produto_fornada: 8 registros limpos
+2026-04-29 02:07:48 | INFO     | 
+--- Gerando dados fixos (decoração, adicionais, recheios exclusivos) ---
+2026-04-29 02:07:48 | INFO     |   ✓ decoracao: 4 registros
+2026-04-29 02:07:48 | INFO     |   ✓ adicional: 10 registros
+2026-04-29 02:07:48 | INFO     |   ✓ adicional_decoracao: 16 registros
+2026-04-29 02:07:48 | INFO     |   ✓ recheio_exclusivo: 3 registros
+2026-04-29 02:07:48 | INFO     |   ✓ imagem_decoracao: 4 registros
+2026-04-29 02:07:48 | INFO     |   ✓ imagem_produto_fornada: 8 registros
+2026-04-29 02:07:48 | INFO     | 
+--- Transformando usuários ---
+2026-04-29 02:07:48 | INFO     |   ⚠ 6 duplicatas removidas de usuarios
+2026-04-29 02:07:48 | INFO     |   ✓ usuario: 120 registros limpos
+2026-04-29 02:07:48 | INFO     | 
+--- Transformando endereços ---
+2026-04-29 02:07:48 | INFO     |   ✓ endereco: 180 registros limpos
+2026-04-29 02:07:48 | INFO     | 
+--- Transformando e decompondo pedidos de bolo ---
+2026-04-29 02:07:48 | INFO     |   ⚠ 15 duplicatas removidas de pedidos_bolo
+2026-04-29 02:07:48 | INFO     |   ✓ recheio_pedido: 500 registros
+2026-04-29 02:07:48 | INFO     |   ✓ bolo: 500 registros
+2026-04-29 02:07:48 | INFO     |   ✓ pedido_bolo: 500 registros
+2026-04-29 02:07:48 | INFO     | 
+--- Transformando e decompondo pedidos de fornada ---
+2026-04-29 02:07:48 | INFO     |   ⚠ 6 duplicatas removidas de pedidos_fornada
+2026-04-29 02:07:48 | INFO     |   ✓ fornada: 49 períodos
+2026-04-29 02:07:48 | INFO     |   ✓ fornada_da_vez: 159 combinações
+2026-04-29 02:07:48 | INFO     |   ✓ pedido_fornada: 200 registros
+2026-04-29 02:07:48 | INFO     | 
+--- Gerando resumo de pedidos ---
+2026-04-29 02:07:48 | INFO     |   ✓ resumo_pedido: 700 registros
+2026-04-29 02:07:48 | INFO     | 
+--- Resumo da transformação ---
+2026-04-29 02:07:48 | INFO     | Total de registros transformados: 2996
+2026-04-29 02:07:48 | INFO     | 
+============================================================
+2026-04-29 02:07:48 | INFO     | FASE 3 — CARGA (MySQL)
+2026-04-29 02:07:48 | INFO     | ============================================================
+2026-04-29 02:07:48 | INFO     | 
+  ✓ Foreign key checks reabilitados
+2026-04-29 02:07:48 | ERROR    | 
+✗ Erro durante ETL: (mysql.connector.errors.DatabaseError) 3734 (HY000): Failed to add the foreign key constraint. Missing column 'id' for constraint 'fk_carrinho_usuario' in the referenced table 'usuario'
+[SQL: 
+CREATE TABLE usuario (
+	nome TEXT, 
+	senha TEXT, 
+	contato TEXT, 
+	data_nascimento DATETIME, 
+	genero TEXT, 
+	imagem_url FLOAT(53), 
+	sys_admin BIGINT, 
+	is_ativo BIGINT
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-04-29 02:07:48 | ERROR    | Detalhes do erro:
+Traceback (most recent call last):
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.DatabaseError: 3734 (HY000): Failed to add the foreign key constraint. Missing column 'id' for constraint 'fk_carrinho_usuario' in the referenced table 'usuario'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\gosta\OneDrive\Área de Trabalho\AnáliseDeDados5ADSC\ScriptPythonLeituraArquivos\scripts\etl_pipeline.py", line 868, in run_etl
+    load(transformed, engine)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\OneDrive\Área de Trabalho\AnáliseDeDados5ADSC\ScriptPythonLeituraArquivos\scripts\etl_pipeline.py", line 755, in load
+    df.to_sql(
+    ~~~~~~~~~^
+        name=tabela,
+        ^^^^^^^^^^^^
+    ...<4 lines>...
+        chunksize=500,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\core\generic.py", line 3052, in to_sql
+    return sql.to_sql(
+           ~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<8 lines>...
+        method=method,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 841, in to_sql
+    return pandas_sql.to_sql(
+           ~~~~~~~~~~~~~~~~~^
+        frame,
+        ^^^^^^
+    ...<9 lines>...
+        **engine_kwargs,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 2027, in to_sql
+    table = self.prep_table(
+        frame=frame,
+    ...<5 lines>...
+        dtype=dtype,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 1932, in prep_table
+    table.create()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 991, in create
+    self._execute_create()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 983, in _execute_create
+    self.table.create(bind=self.pd_sql.con)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\schema.py", line 1288, in create
+    bind._run_ddl_visitor(ddl.SchemaGenerator, self, checkfirst=checkfirst)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 2467, in _run_ddl_visitor
+    ).traverse_single(element)
+      ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\visitors.py", line 661, in traverse_single
+    return meth(obj, **kw)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 1022, in visit_table
+    )._invoke_with(self.connection)
+      ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 321, in _invoke_with
+    return bind.execute(self)
+           ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 187, in _execute_on_connection
+    return connection._execute_ddl(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1530, in _execute_ddl
+    ret = self._execute_context(
+        dialect,
+    ...<4 lines>...
+        compiled,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.DatabaseError: (mysql.connector.errors.DatabaseError) 3734 (HY000): Failed to add the foreign key constraint. Missing column 'id' for constraint 'fk_carrinho_usuario' in the referenced table 'usuario'
+[SQL: 
+CREATE TABLE usuario (
+	nome TEXT, 
+	senha TEXT, 
+	contato TEXT, 
+	data_nascimento DATETIME, 
+	genero TEXT, 
+	imagem_url FLOAT(53), 
+	sys_admin BIGINT, 
+	is_ativo BIGINT
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-04-29 02:18:09 | INFO     | ╔══════════════════════════════════════════════════════════╗
+2026-04-29 02:18:09 | INFO     | ║   ETL PIPELINE — Confeitaria Carambolo | Banco teiko      ║
+2026-04-29 02:18:09 | INFO     | ╚══════════════════════════════════════════════════════════╝
+2026-04-29 02:18:09 | INFO     | Início: 2026-04-29 02:18:09
+2026-04-29 02:18:09 | INFO     | Database: teiko@localhost:3306
+2026-04-29 02:18:09 | INFO     | ============================================================
+2026-04-29 02:18:09 | INFO     | FASE 1 — EXTRAÇÃO
+2026-04-29 02:18:09 | INFO     | ============================================================
+2026-04-29 02:18:09 | INFO     |   ✓ massas.csv: 10 linhas x 3 colunas
+2026-04-29 02:18:09 | INFO     |   ✓ coberturas.csv: 6 linhas x 3 colunas
+2026-04-29 02:18:09 | INFO     |   ✓ recheios_unitarios.csv: 19 linhas x 4 colunas
+2026-04-29 02:18:09 | INFO     |   ✓ produtos_fornada.csv: 8 linhas x 5 colunas
+2026-04-29 02:18:09 | INFO     |   ✓ enderecos.csv: 180 linhas x 11 colunas
+2026-04-29 02:18:09 | INFO     |   ✓ usuarios.xlsx: 126 linhas x 8 colunas
+2026-04-29 02:18:09 | INFO     |   ✓ pedidos_bolo.xlsx: 515 linhas x 20 colunas
+2026-04-29 02:18:09 | INFO     |   ✓ pedidos_fornada.xlsx: 206 linhas x 16 colunas
+2026-04-29 02:18:09 | INFO     | 
+Total de fontes extraídas: 8
+2026-04-29 02:18:09 | INFO     | 
+============================================================
+2026-04-29 02:18:09 | INFO     | FASE 2 — TRANSFORMAÇÃO
+2026-04-29 02:18:09 | INFO     | ============================================================
+2026-04-29 02:18:09 | INFO     | 
+--- Transformando catálogos ---
+2026-04-29 02:18:09 | INFO     |   ✓ massa: 10 registros limpos
+2026-04-29 02:18:09 | INFO     |   ✓ cobertura: 6 registros limpos
+2026-04-29 02:18:09 | INFO     |   ✓ recheio_unitario: 19 registros limpos
+2026-04-29 02:18:09 | INFO     |   ✓ produto_fornada: 8 registros limpos
+2026-04-29 02:18:09 | INFO     | 
+--- Gerando dados fixos (decoração, adicionais, recheios exclusivos) ---
+2026-04-29 02:18:09 | INFO     |   ✓ decoracao: 4 registros
+2026-04-29 02:18:09 | INFO     |   ✓ adicional: 10 registros
+2026-04-29 02:18:09 | INFO     |   ✓ adicional_decoracao: 16 registros
+2026-04-29 02:18:09 | INFO     |   ✓ recheio_exclusivo: 3 registros
+2026-04-29 02:18:09 | INFO     |   ✓ imagem_decoracao: 4 registros
+2026-04-29 02:18:09 | INFO     |   ✓ imagem_produto_fornada: 8 registros
+2026-04-29 02:18:09 | INFO     | 
+--- Transformando usuários ---
+2026-04-29 02:18:09 | INFO     |   ⚠ 6 duplicatas removidas de usuarios
+2026-04-29 02:18:09 | INFO     |   ✓ usuario: 120 registros limpos
+2026-04-29 02:18:09 | INFO     | 
+--- Transformando endereços ---
+2026-04-29 02:18:09 | INFO     |   ✓ endereco: 180 registros limpos
+2026-04-29 02:18:09 | INFO     | 
+--- Transformando e decompondo pedidos de bolo ---
+2026-04-29 02:18:09 | INFO     |   ⚠ 15 duplicatas removidas de pedidos_bolo
+2026-04-29 02:18:09 | INFO     |   ✓ recheio_pedido: 500 registros
+2026-04-29 02:18:09 | INFO     |   ✓ bolo: 500 registros
+2026-04-29 02:18:09 | INFO     |   ✓ pedido_bolo: 500 registros
+2026-04-29 02:18:09 | INFO     | 
+--- Transformando e decompondo pedidos de fornada ---
+2026-04-29 02:18:09 | INFO     |   ⚠ 6 duplicatas removidas de pedidos_fornada
+2026-04-29 02:18:09 | INFO     |   ✓ fornada: 49 períodos
+2026-04-29 02:18:09 | INFO     |   ✓ fornada_da_vez: 159 combinações
+2026-04-29 02:18:09 | INFO     |   ✓ pedido_fornada: 200 registros
+2026-04-29 02:18:09 | INFO     | 
+--- Gerando resumo de pedidos ---
+2026-04-29 02:18:09 | INFO     |   ✓ resumo_pedido: 700 registros
+2026-04-29 02:18:09 | INFO     | 
+--- Resumo da transformação ---
+2026-04-29 02:18:09 | INFO     | Total de registros transformados: 2996
+2026-04-29 02:18:10 | INFO     | 
+============================================================
+2026-04-29 02:18:10 | INFO     | FASE 3 — CARGA (MySQL)
+2026-04-29 02:18:10 | INFO     | ============================================================
+2026-04-29 02:18:10 | INFO     | 
+  ✓ Foreign key checks reabilitados
+2026-04-29 02:18:10 | ERROR    | 
+✗ Erro durante ETL: (mysql.connector.errors.DatabaseError) 3734 (HY000): Failed to add the foreign key constraint. Missing column 'id' for constraint 'fk_carrinho_usuario' in the referenced table 'usuario'
+[SQL: 
+CREATE TABLE usuario (
+	nome TEXT, 
+	senha TEXT, 
+	contato TEXT, 
+	data_nascimento DATETIME, 
+	genero TEXT, 
+	imagem_url FLOAT(53), 
+	sys_admin BIGINT, 
+	is_ativo BIGINT
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-04-29 02:18:10 | ERROR    | Detalhes do erro:
+Traceback (most recent call last):
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.DatabaseError: 3734 (HY000): Failed to add the foreign key constraint. Missing column 'id' for constraint 'fk_carrinho_usuario' in the referenced table 'usuario'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\gosta\OneDrive\Área de Trabalho\AnáliseDeDados5ADSC\ScriptPythonLeituraArquivos\scripts\etl_pipeline.py", line 868, in run_etl
+    load(transformed, engine)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\OneDrive\Área de Trabalho\AnáliseDeDados5ADSC\ScriptPythonLeituraArquivos\scripts\etl_pipeline.py", line 755, in load
+    df.to_sql(
+    ~~~~~~~~~^
+        name=tabela,
+        ^^^^^^^^^^^^
+    ...<4 lines>...
+        chunksize=500,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\core\generic.py", line 3052, in to_sql
+    return sql.to_sql(
+           ~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<8 lines>...
+        method=method,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 841, in to_sql
+    return pandas_sql.to_sql(
+           ~~~~~~~~~~~~~~~~~^
+        frame,
+        ^^^^^^
+    ...<9 lines>...
+        **engine_kwargs,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 2027, in to_sql
+    table = self.prep_table(
+        frame=frame,
+    ...<5 lines>...
+        dtype=dtype,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 1932, in prep_table
+    table.create()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 999, in create
+    self._execute_create()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\pandas\io\sql.py", line 983, in _execute_create
+    self.table.create(bind=self.pd_sql.con)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\schema.py", line 1288, in create
+    bind._run_ddl_visitor(ddl.SchemaGenerator, self, checkfirst=checkfirst)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 2467, in _run_ddl_visitor
+    ).traverse_single(element)
+      ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\visitors.py", line 661, in traverse_single
+    return meth(obj, **kw)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 1022, in visit_table
+    )._invoke_with(self.connection)
+      ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 321, in _invoke_with
+    return bind.execute(self)
+           ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 187, in _execute_on_connection
+    return connection._execute_ddl(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1530, in _execute_ddl
+    ret = self._execute_context(
+        dialect,
+    ...<4 lines>...
+        compiled,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\gosta\AppData\Roaming\Python\Python314\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+sqlalchemy.exc.DatabaseError: (mysql.connector.errors.DatabaseError) 3734 (HY000): Failed to add the foreign key constraint. Missing column 'id' for constraint 'fk_carrinho_usuario' in the referenced table 'usuario'
+[SQL: 
+CREATE TABLE usuario (
+	nome TEXT, 
+	senha TEXT, 
+	contato TEXT, 
+	data_nascimento DATETIME, 
+	genero TEXT, 
+	imagem_url FLOAT(53), 
+	sys_admin BIGINT, 
+	is_ativo BIGINT
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-04-29 02:19:55 | INFO     | ╔══════════════════════════════════════════════════════════╗
+2026-04-29 02:19:55 | INFO     | ║   ETL PIPELINE — Confeitaria Carambolo | Banco teiko      ║
+2026-04-29 02:19:55 | INFO     | ╚══════════════════════════════════════════════════════════╝
+2026-04-29 02:19:55 | INFO     | Início: 2026-04-29 02:19:55
+2026-04-29 02:19:55 | INFO     | Database: teiko@localhost:3306
+2026-04-29 02:19:55 | INFO     | ============================================================
+2026-04-29 02:19:55 | INFO     | FASE 1 — EXTRAÇÃO
+2026-04-29 02:19:55 | INFO     | ============================================================
+2026-04-29 02:19:55 | INFO     |   ✓ massas.csv: 10 linhas x 3 colunas
+2026-04-29 02:19:55 | INFO     |   ✓ coberturas.csv: 6 linhas x 3 colunas
+2026-04-29 02:19:55 | INFO     |   ✓ recheios_unitarios.csv: 19 linhas x 4 colunas
+2026-04-29 02:19:55 | INFO     |   ✓ produtos_fornada.csv: 8 linhas x 5 colunas
+2026-04-29 02:19:55 | INFO     |   ✓ enderecos.csv: 180 linhas x 11 colunas
+2026-04-29 02:19:55 | INFO     |   ✓ usuarios.xlsx: 126 linhas x 8 colunas
+2026-04-29 02:19:55 | INFO     |   ✓ pedidos_bolo.xlsx: 515 linhas x 20 colunas
+2026-04-29 02:19:55 | INFO     |   ✓ pedidos_fornada.xlsx: 206 linhas x 16 colunas
+2026-04-29 02:19:55 | INFO     | 
+Total de fontes extraídas: 8
+2026-04-29 02:19:55 | INFO     | 
+============================================================
+2026-04-29 02:19:55 | INFO     | FASE 2 — TRANSFORMAÇÃO
+2026-04-29 02:19:55 | INFO     | ============================================================
+2026-04-29 02:19:55 | INFO     | 
+--- Transformando catálogos ---
+2026-04-29 02:19:55 | INFO     |   ✓ massa: 10 registros limpos
+2026-04-29 02:19:55 | INFO     |   ✓ cobertura: 6 registros limpos
+2026-04-29 02:19:55 | INFO     |   ✓ recheio_unitario: 19 registros limpos
+2026-04-29 02:19:55 | INFO     |   ✓ produto_fornada: 8 registros limpos
+2026-04-29 02:19:55 | INFO     | 
+--- Gerando dados fixos (decoração, adicionais, recheios exclusivos) ---
+2026-04-29 02:19:55 | INFO     |   ✓ decoracao: 4 registros
+2026-04-29 02:19:55 | INFO     |   ✓ adicional: 10 registros
+2026-04-29 02:19:55 | INFO     |   ✓ adicional_decoracao: 16 registros
+2026-04-29 02:19:55 | INFO     |   ✓ recheio_exclusivo: 3 registros
+2026-04-29 02:19:55 | INFO     |   ✓ imagem_decoracao: 4 registros
+2026-04-29 02:19:55 | INFO     |   ✓ imagem_produto_fornada: 8 registros
+2026-04-29 02:19:55 | INFO     | 
+--- Transformando usuários ---
+2026-04-29 02:19:55 | INFO     |   ⚠ 6 duplicatas removidas de usuarios
+2026-04-29 02:19:55 | INFO     |   ✓ usuario: 120 registros limpos
+2026-04-29 02:19:55 | INFO     | 
+--- Transformando endereços ---
+2026-04-29 02:19:55 | INFO     |   ✓ endereco: 180 registros limpos
+2026-04-29 02:19:55 | INFO     | 
+--- Transformando e decompondo pedidos de bolo ---
+2026-04-29 02:19:56 | INFO     |   ⚠ 15 duplicatas removidas de pedidos_bolo
+2026-04-29 02:19:56 | INFO     |   ✓ recheio_pedido: 500 registros
+2026-04-29 02:19:56 | INFO     |   ✓ bolo: 500 registros
+2026-04-29 02:19:56 | INFO     |   ✓ pedido_bolo: 500 registros
+2026-04-29 02:19:56 | INFO     | 
+--- Transformando e decompondo pedidos de fornada ---
+2026-04-29 02:19:56 | INFO     |   ⚠ 6 duplicatas removidas de pedidos_fornada
+2026-04-29 02:19:56 | INFO     |   ✓ fornada: 49 períodos
+2026-04-29 02:19:56 | INFO     |   ✓ fornada_da_vez: 159 combinações
+2026-04-29 02:19:56 | INFO     |   ✓ pedido_fornada: 200 registros
+2026-04-29 02:19:56 | INFO     | 
+--- Gerando resumo de pedidos ---
+2026-04-29 02:19:56 | INFO     |   ✓ resumo_pedido: 700 registros
+2026-04-29 02:19:56 | INFO     | 
+--- Resumo da transformação ---
+2026-04-29 02:19:56 | INFO     | Total de registros transformados: 2996
+2026-04-29 02:19:56 | INFO     | 
+============================================================
+2026-04-29 02:19:56 | INFO     | FASE 3 — CARGA (MySQL)
+2026-04-29 02:19:56 | INFO     | ============================================================
+2026-04-29 02:19:56 | INFO     | 
+--- Limpando tabelas (TRUNCATE) ---
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE resumo_pedido
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE pedido_fornada
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE pedido_bolo
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE bolo
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE recheio_pedido
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE fornada_da_vez
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE fornada
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE imagem_decoracao
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE imagem_produto_fornada
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE produto_fornada
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE recheio_exclusivo
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE recheio_unitario
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE adicional_decoracao
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE adicional
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE decoracao
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE cobertura
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE massa
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE endereco
+2026-04-29 02:19:56 | INFO     |   ✓ TRUNCATE usuario
+2026-04-29 02:19:56 | INFO     | 
+--- Inserindo dados ---
+2026-04-29 02:19:56 | INFO     |   ✓ usuario: 120 registros carregados
+2026-04-29 02:19:56 | INFO     |   ✓ endereco: 180 registros carregados
+2026-04-29 02:19:56 | INFO     |   ✓ massa: 10 registros carregados
+2026-04-29 02:19:56 | INFO     |   ✓ cobertura: 6 registros carregados
+2026-04-29 02:19:56 | INFO     |   ✓ decoracao: 4 registros carregados
+2026-04-29 02:19:56 | INFO     |   ✓ adicional: 10 registros carregados
+2026-04-29 02:19:57 | INFO     |   ✓ adicional_decoracao: 16 registros carregados
+2026-04-29 02:19:57 | INFO     |   ✓ recheio_unitario: 19 registros carregados
+2026-04-29 02:19:57 | INFO     |   ✓ recheio_exclusivo: 3 registros carregados
+2026-04-29 02:19:58 | INFO     |   ✓ produto_fornada: 8 registros carregados
+2026-04-29 02:19:58 | INFO     |   ✓ imagem_produto_fornada: 8 registros carregados
+2026-04-29 02:19:58 | INFO     |   ✓ imagem_decoracao: 4 registros carregados
+2026-04-29 02:19:59 | INFO     |   ✓ fornada: 49 registros carregados
+2026-04-29 02:19:59 | INFO     |   ✓ fornada_da_vez: 159 registros carregados
+2026-04-29 02:19:59 | INFO     |   ✓ recheio_pedido: 500 registros carregados
+2026-04-29 02:20:00 | INFO     |   ✓ bolo: 500 registros carregados
+2026-04-29 02:20:00 | INFO     |   ✓ pedido_bolo: 500 registros carregados
+2026-04-29 02:20:00 | INFO     |   ✓ pedido_fornada: 200 registros carregados
+2026-04-29 02:20:00 | INFO     |   ✓ resumo_pedido: 700 registros carregados
+2026-04-29 02:20:00 | INFO     | 
+  ✓ Foreign key checks reabilitados
+2026-04-29 02:20:00 | INFO     | 
+✅ Carga concluída com sucesso!
+2026-04-29 02:20:00 | INFO     | 
+============================================================
+2026-04-29 02:20:00 | INFO     | VALIDAÇÃO PÓS-CARGA
+2026-04-29 02:20:00 | INFO     | ============================================================
+2026-04-29 02:20:00 | INFO     |   usuario: 120 registros
+2026-04-29 02:20:00 | INFO     |   endereco: 180 registros
+2026-04-29 02:20:00 | INFO     |   massa: 10 registros
+2026-04-29 02:20:00 | INFO     |   cobertura: 6 registros
+2026-04-29 02:20:00 | INFO     |   decoracao: 4 registros
+2026-04-29 02:20:00 | INFO     |   adicional: 10 registros
+2026-04-29 02:20:00 | INFO     |   adicional_decoracao: 16 registros
+2026-04-29 02:20:00 | INFO     |   recheio_unitario: 19 registros
+2026-04-29 02:20:00 | INFO     |   recheio_exclusivo: 3 registros
+2026-04-29 02:20:00 | INFO     |   produto_fornada: 8 registros
+2026-04-29 02:20:00 | INFO     |   imagem_produto_fornada: 8 registros
+2026-04-29 02:20:00 | INFO     |   imagem_decoracao: 4 registros
+2026-04-29 02:20:00 | INFO     |   fornada: 49 registros
+2026-04-29 02:20:00 | INFO     |   fornada_da_vez: 159 registros
+2026-04-29 02:20:00 | INFO     |   recheio_pedido: 500 registros
+2026-04-29 02:20:00 | INFO     |   bolo: 500 registros
+2026-04-29 02:20:00 | INFO     |   pedido_bolo: 500 registros
+2026-04-29 02:20:00 | INFO     |   pedido_fornada: 200 registros
+2026-04-29 02:20:00 | INFO     |   resumo_pedido: 700 registros
+2026-04-29 02:20:00 | INFO     | 
+--- Validação de KPIs ---
+2026-04-29 02:20:00 | INFO     |   Pedidos Pendentes - Top 5 Massas:
+2026-04-29 02:20:00 | INFO     |     limao_siciliano: 11 pedidos
+2026-04-29 02:20:00 | INFO     |     cacau_expresso: 10 pedidos
+2026-04-29 02:20:00 | INFO     |     morango: 10 pedidos
+2026-04-29 02:20:00 | INFO     |     avela: 9 pedidos
+2026-04-29 02:20:00 | INFO     |     cacau: 5 pedidos
+2026-04-29 02:20:00 | INFO     |   Principais Clientes:
+2026-04-29 02:20:00 | INFO     |     Rafaela Martins: 2 pedidos
+2026-04-29 02:20:00 | INFO     |     Dr. Diogo Da Cruz: 1 pedidos
+2026-04-29 02:20:00 | INFO     |     Giovanna Pastor: 1 pedidos
+2026-04-29 02:20:00 | INFO     |     Melina Pires: 1 pedidos
+2026-04-29 02:20:00 | INFO     |     Amanda Das Neves: 1 pedidos
+2026-04-29 02:20:00 | INFO     | 
+============================================================
+2026-04-29 02:20:00 | INFO     | ✅ ETL CONCLUÍDO COM SUCESSO em 4.7s
+2026-04-29 02:20:00 | INFO     | ============================================================
+2026-04-29 02:30:24 | INFO     | ╔══════════════════════════════════════════════════════════╗
+2026-04-29 02:30:24 | INFO     | ║   ETL PIPELINE — Confeitaria Carambolo | Banco teiko      ║
+2026-04-29 02:30:24 | INFO     | ╚══════════════════════════════════════════════════════════╝
+2026-04-29 02:30:24 | INFO     | Início: 2026-04-29 02:30:24
+2026-04-29 02:30:24 | INFO     | Database: teiko@localhost:3306
+2026-04-29 02:30:24 | INFO     | ============================================================
+2026-04-29 02:30:24 | INFO     | FASE 1 — EXTRAÇÃO
+2026-04-29 02:30:24 | INFO     | ============================================================
+2026-04-29 02:30:24 | INFO     |   ✓ massas.csv: 10 linhas x 3 colunas
+2026-04-29 02:30:24 | INFO     |   ✓ coberturas.csv: 6 linhas x 3 colunas
+2026-04-29 02:30:24 | INFO     |   ✓ recheios_unitarios.csv: 19 linhas x 4 colunas
+2026-04-29 02:30:24 | INFO     |   ✓ produtos_fornada.csv: 8 linhas x 5 colunas
+2026-04-29 02:30:24 | INFO     |   ✓ enderecos.csv: 180 linhas x 11 colunas
+2026-04-29 02:30:25 | INFO     |   ✓ usuarios.xlsx: 126 linhas x 8 colunas
+2026-04-29 02:30:25 | INFO     |   ✓ pedidos_bolo.xlsx: 515 linhas x 20 colunas
+2026-04-29 02:30:25 | INFO     |   ✓ pedidos_fornada.xlsx: 206 linhas x 16 colunas
+2026-04-29 02:30:25 | INFO     | 
+Total de fontes extraídas: 8
+2026-04-29 02:30:25 | INFO     | 
+============================================================
+2026-04-29 02:30:25 | INFO     | FASE 2 — TRANSFORMAÇÃO
+2026-04-29 02:30:25 | INFO     | ============================================================
+2026-04-29 02:30:25 | INFO     | 
+--- Transformando catálogos ---
+2026-04-29 02:30:25 | INFO     |   ✓ massa: 10 registros limpos
+2026-04-29 02:30:25 | INFO     |   ✓ cobertura: 6 registros limpos
+2026-04-29 02:30:25 | INFO     |   ✓ recheio_unitario: 19 registros limpos
+2026-04-29 02:30:25 | INFO     |   ✓ produto_fornada: 8 registros limpos
+2026-04-29 02:30:25 | INFO     | 
+--- Gerando dados fixos (decoração, adicionais, recheios exclusivos) ---
+2026-04-29 02:30:25 | INFO     |   ✓ decoracao: 4 registros
+2026-04-29 02:30:25 | INFO     |   ✓ adicional: 10 registros
+2026-04-29 02:30:25 | INFO     |   ✓ adicional_decoracao: 16 registros
+2026-04-29 02:30:25 | INFO     |   ✓ recheio_exclusivo: 3 registros
+2026-04-29 02:30:25 | INFO     |   ✓ imagem_decoracao: 4 registros
+2026-04-29 02:30:25 | INFO     |   ✓ imagem_produto_fornada: 8 registros
+2026-04-29 02:30:25 | INFO     | 
+--- Transformando usuários ---
+2026-04-29 02:30:25 | INFO     |   ⚠ 6 duplicatas removidas de usuarios
+2026-04-29 02:30:25 | INFO     |   ✓ usuario: 120 registros limpos
+2026-04-29 02:30:25 | INFO     | 
+--- Transformando endereços ---
+2026-04-29 02:30:25 | INFO     |   ✓ endereco: 180 registros limpos
+2026-04-29 02:30:25 | INFO     | 
+--- Transformando e decompondo pedidos de bolo ---
+2026-04-29 02:30:25 | INFO     |   ⚠ 15 duplicatas removidas de pedidos_bolo
+2026-04-29 02:30:25 | INFO     |   ✓ recheio_pedido: 500 registros
+2026-04-29 02:30:25 | INFO     |   ✓ bolo: 500 registros
+2026-04-29 02:30:25 | INFO     |   ✓ pedido_bolo: 500 registros
+2026-04-29 02:30:25 | INFO     | 
+--- Transformando e decompondo pedidos de fornada ---
+2026-04-29 02:30:25 | INFO     |   ⚠ 6 duplicatas removidas de pedidos_fornada
+2026-04-29 02:30:25 | INFO     |   ✓ fornada: 49 períodos
+2026-04-29 02:30:25 | INFO     |   ✓ fornada_da_vez: 159 combinações
+2026-04-29 02:30:25 | INFO     |   ✓ pedido_fornada: 200 registros
+2026-04-29 02:30:25 | INFO     | 
+--- Gerando resumo de pedidos ---
+2026-04-29 02:30:25 | INFO     |   ✓ resumo_pedido: 700 registros
+2026-04-29 02:30:25 | INFO     | 
+--- Resumo da transformação ---
+2026-04-29 02:30:25 | INFO     | Total de registros transformados: 2996
+2026-04-29 02:30:25 | INFO     | 
+============================================================
+2026-04-29 02:30:25 | INFO     | FASE 3 — CARGA (MySQL)
+2026-04-29 02:30:25 | INFO     | ============================================================
+2026-04-29 02:30:25 | INFO     | 
+--- Limpando tabelas (TRUNCATE) ---
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE resumo_pedido
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE pedido_fornada
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE pedido_bolo
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE bolo
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE recheio_pedido
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE fornada_da_vez
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE fornada
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE imagem_decoracao
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE imagem_produto_fornada
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE produto_fornada
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE recheio_exclusivo
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE recheio_unitario
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE adicional_decoracao
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE adicional
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE decoracao
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE cobertura
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE massa
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE endereco
+2026-04-29 02:30:26 | INFO     |   ✓ TRUNCATE usuario
+2026-04-29 02:30:26 | INFO     | 
+--- Inserindo dados ---
+2026-04-29 02:30:26 | INFO     |   ✓ usuario: 120 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ endereco: 180 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ massa: 10 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ cobertura: 6 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ decoracao: 4 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ adicional: 10 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ adicional_decoracao: 16 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ recheio_unitario: 19 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ recheio_exclusivo: 3 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ produto_fornada: 8 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ imagem_produto_fornada: 8 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ imagem_decoracao: 4 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ fornada: 49 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ fornada_da_vez: 159 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ recheio_pedido: 500 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ bolo: 500 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ pedido_bolo: 500 registros carregados
+2026-04-29 02:30:26 | INFO     |   ✓ pedido_fornada: 200 registros carregados
+2026-04-29 02:30:27 | INFO     |   ✓ resumo_pedido: 700 registros carregados
+2026-04-29 02:30:27 | INFO     | 
+  ✓ Foreign key checks reabilitados
+2026-04-29 02:30:27 | INFO     | 
+✅ Carga concluída com sucesso!
+2026-04-29 02:30:27 | INFO     | 
+============================================================
+2026-04-29 02:30:27 | INFO     | VALIDAÇÃO PÓS-CARGA
+2026-04-29 02:30:27 | INFO     | ============================================================
+2026-04-29 02:30:27 | INFO     |   usuario: 120 registros
+2026-04-29 02:30:27 | INFO     |   endereco: 180 registros
+2026-04-29 02:30:27 | INFO     |   massa: 10 registros
+2026-04-29 02:30:27 | INFO     |   cobertura: 6 registros
+2026-04-29 02:30:27 | INFO     |   decoracao: 4 registros
+2026-04-29 02:30:27 | INFO     |   adicional: 10 registros
+2026-04-29 02:30:27 | INFO     |   adicional_decoracao: 16 registros
+2026-04-29 02:30:27 | INFO     |   recheio_unitario: 19 registros
+2026-04-29 02:30:27 | INFO     |   recheio_exclusivo: 3 registros
+2026-04-29 02:30:27 | INFO     |   produto_fornada: 8 registros
+2026-04-29 02:30:27 | INFO     |   imagem_produto_fornada: 8 registros
+2026-04-29 02:30:27 | INFO     |   imagem_decoracao: 4 registros
+2026-04-29 02:30:27 | INFO     |   fornada: 49 registros
+2026-04-29 02:30:27 | INFO     |   fornada_da_vez: 159 registros
+2026-04-29 02:30:27 | INFO     |   recheio_pedido: 500 registros
+2026-04-29 02:30:27 | INFO     |   bolo: 500 registros
+2026-04-29 02:30:27 | INFO     |   pedido_bolo: 500 registros
+2026-04-29 02:30:27 | INFO     |   pedido_fornada: 200 registros
+2026-04-29 02:30:27 | INFO     |   resumo_pedido: 700 registros
+2026-04-29 02:30:27 | INFO     | 
+--- Validação de KPIs ---
+2026-04-29 02:30:27 | INFO     |   Pedidos Pendentes - Top 5 Massas:
+2026-04-29 02:30:27 | INFO     |     limao_siciliano: 11 pedidos
+2026-04-29 02:30:27 | INFO     |     cacau_expresso: 10 pedidos
+2026-04-29 02:30:27 | INFO     |     morango: 10 pedidos
+2026-04-29 02:30:27 | INFO     |     avela: 9 pedidos
+2026-04-29 02:30:27 | INFO     |     cacau: 5 pedidos
+2026-04-29 02:30:27 | INFO     |   Principais Clientes:
+2026-04-29 02:30:27 | INFO     |     Rafaela Martins: 2 pedidos
+2026-04-29 02:30:27 | INFO     |     Dr. Diogo Da Cruz: 1 pedidos
+2026-04-29 02:30:27 | INFO     |     Giovanna Pastor: 1 pedidos
+2026-04-29 02:30:27 | INFO     |     Melina Pires: 1 pedidos
+2026-04-29 02:30:27 | INFO     |     Amanda Das Neves: 1 pedidos
+2026-04-29 02:30:27 | INFO     | 
+============================================================
+2026-04-29 02:30:27 | INFO     | ✅ ETL CONCLUÍDO COM SUCESSO em 2.6s
+2026-04-29 02:30:27 | INFO     | ============================================================
+2026-04-29 03:50:07 | INFO     | ╔══════════════════════════════════════════════════════════╗
+2026-04-29 03:50:07 | INFO     | ║   ETL PIPELINE (API) — Confeitaria Carambolo              ║
+2026-04-29 03:50:07 | INFO     | ╚══════════════════════════════════════════════════════════╝
+2026-04-29 03:50:07 | INFO     | Início: 2026-04-29 03:50:07
+2026-04-29 03:50:07 | INFO     | Database: teiko@localhost:3306
+2026-04-29 03:50:07 | INFO     | ============================================================
+2026-04-29 03:50:07 | INFO     | FASE 1 — EXTRAÇÃO
+2026-04-29 03:50:07 | INFO     | ============================================================
+2026-04-29 03:50:07 | INFO     |   ✓ massas.csv: 10 linhas x 3 colunas
+2026-04-29 03:50:07 | INFO     |   ✓ coberturas.csv: 6 linhas x 3 colunas
+2026-04-29 03:50:07 | INFO     |   ✓ recheios_unitarios.csv: 19 linhas x 4 colunas
+2026-04-29 03:50:07 | INFO     |   ✓ produtos_fornada.csv: 8 linhas x 5 colunas
+2026-04-29 03:50:07 | INFO     |   ✓ enderecos.csv: 180 linhas x 11 colunas
+2026-04-29 03:50:08 | INFO     |   ✓ usuarios.xlsx: 126 linhas x 8 colunas
+2026-04-29 03:50:08 | INFO     |   ✓ pedidos_bolo.xlsx: 515 linhas x 20 colunas
+2026-04-29 03:50:08 | INFO     |   ✓ pedidos_fornada.xlsx: 206 linhas x 16 colunas
+2026-04-29 03:50:08 | INFO     | 
+Total de fontes extraídas: 8
+2026-04-29 03:50:08 | INFO     | 
+============================================================
+2026-04-29 03:50:08 | INFO     | FASE 2 — TRANSFORMAÇÃO
+2026-04-29 03:50:08 | INFO     | ============================================================
+2026-04-29 03:50:08 | INFO     | 
+--- Transformando catálogos ---
+2026-04-29 03:50:08 | INFO     |   ✓ massa: 10 registros limpos
+2026-04-29 03:50:08 | INFO     |   ✓ cobertura: 6 registros limpos
+2026-04-29 03:50:08 | INFO     |   ✓ recheio_unitario: 19 registros limpos
+2026-04-29 03:50:08 | INFO     |   ✓ produto_fornada: 8 registros limpos
+2026-04-29 03:50:08 | INFO     | 
+--- Gerando dados fixos (decoração, adicionais, recheios exclusivos) ---
+2026-04-29 03:50:08 | INFO     |   ✓ decoracao: 4 registros
+2026-04-29 03:50:08 | INFO     |   ✓ adicional: 10 registros
+2026-04-29 03:50:08 | INFO     |   ✓ adicional_decoracao: 16 registros
+2026-04-29 03:50:08 | INFO     |   ✓ recheio_exclusivo: 3 registros
+2026-04-29 03:50:08 | INFO     |   ✓ imagem_decoracao: 4 registros
+2026-04-29 03:50:08 | INFO     |   ✓ imagem_produto_fornada: 8 registros
+2026-04-29 03:50:08 | INFO     | 
+--- Transformando usuários ---
+2026-04-29 03:50:08 | INFO     |   ⚠ 6 duplicatas removidas de usuarios
+2026-04-29 03:50:08 | INFO     |   ✓ usuario: 120 registros limpos
+2026-04-29 03:50:08 | INFO     | 
+--- Transformando endereços ---
+2026-04-29 03:50:08 | INFO     |   ✓ endereco: 180 registros limpos
+2026-04-29 03:50:08 | INFO     | 
+--- Transformando e decompondo pedidos de bolo ---
+2026-04-29 03:50:08 | INFO     |   ⚠ 15 duplicatas removidas de pedidos_bolo
+2026-04-29 03:50:08 | INFO     |   ✓ recheio_pedido: 500 registros
+2026-04-29 03:50:08 | INFO     |   ✓ bolo: 500 registros
+2026-04-29 03:50:09 | INFO     |   ✓ pedido_bolo: 500 registros
+2026-04-29 03:50:09 | INFO     | 
+--- Transformando e decompondo pedidos de fornada ---
+2026-04-29 03:50:09 | INFO     |   ⚠ 6 duplicatas removidas de pedidos_fornada
+2026-04-29 03:50:09 | INFO     |   ✓ fornada: 49 períodos
+2026-04-29 03:50:09 | INFO     |   ✓ fornada_da_vez: 159 combinações
+2026-04-29 03:50:09 | INFO     |   ✓ pedido_fornada: 200 registros
+2026-04-29 03:50:09 | INFO     | 
+--- Gerando resumo de pedidos ---
+2026-04-29 03:50:09 | INFO     |   ✓ resumo_pedido: 700 registros
+2026-04-29 03:50:09 | INFO     | 
+--- Resumo da transformação ---
+2026-04-29 03:50:09 | INFO     | Total de registros transformados: 2996
+2026-04-29 03:50:09 | INFO     | 
+============================================================
+2026-04-29 03:50:09 | INFO     | FASE 3 — CARGA (MySQL)
+2026-04-29 03:50:09 | INFO     | ============================================================
+2026-04-29 03:50:09 | INFO     | 
+--- Limpando tabelas (TRUNCATE) ---
+2026-04-29 03:50:09 | INFO     |   ✓ TRUNCATE resumo_pedido
+2026-04-29 03:50:09 | INFO     |   ✓ TRUNCATE pedido_fornada
+2026-04-29 03:50:09 | INFO     |   ✓ TRUNCATE pedido_bolo
+2026-04-29 03:50:09 | INFO     |   ✓ TRUNCATE bolo
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE recheio_pedido
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE fornada_da_vez
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE fornada
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE imagem_decoracao
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE imagem_produto_fornada
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE produto_fornada
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE recheio_exclusivo
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE recheio_unitario
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE adicional_decoracao
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE adicional
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE decoracao
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE cobertura
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE massa
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE endereco
+2026-04-29 03:50:10 | INFO     |   ✓ TRUNCATE usuario
+2026-04-29 03:50:10 | INFO     | 
+--- Inserindo dados ---
+2026-04-29 03:50:10 | INFO     |   ✓ usuario: 120 registros carregados
+2026-04-29 03:50:10 | INFO     |   ✓ endereco: 180 registros carregados
+2026-04-29 03:50:10 | INFO     |   ✓ massa: 10 registros carregados
+2026-04-29 03:50:10 | INFO     |   ✓ cobertura: 6 registros carregados
+2026-04-29 03:50:10 | INFO     |   ✓ decoracao: 4 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ adicional: 10 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ adicional_decoracao: 16 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ recheio_unitario: 19 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ recheio_exclusivo: 3 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ produto_fornada: 8 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ imagem_produto_fornada: 8 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ imagem_decoracao: 4 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ fornada: 49 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ fornada_da_vez: 159 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ recheio_pedido: 500 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ bolo: 500 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ pedido_bolo: 500 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ pedido_fornada: 200 registros carregados
+2026-04-29 03:50:11 | INFO     |   ✓ resumo_pedido: 700 registros carregados
+2026-04-29 03:50:11 | INFO     | 
+  ✓ Foreign key checks reabilitados
+2026-04-29 03:50:11 | INFO     | 
+✅ Carga concluída com sucesso!
+2026-04-29 03:50:11 | INFO     | 
+============================================================
+2026-04-29 03:50:11 | INFO     | VALIDAÇÃO PÓS-CARGA
+2026-04-29 03:50:11 | INFO     | ============================================================
+2026-04-29 03:50:11 | INFO     |   usuario: 120 registros
+2026-04-29 03:50:11 | INFO     |   endereco: 180 registros
+2026-04-29 03:50:11 | INFO     |   massa: 10 registros
+2026-04-29 03:50:11 | INFO     |   cobertura: 6 registros
+2026-04-29 03:50:11 | INFO     |   decoracao: 4 registros
+2026-04-29 03:50:11 | INFO     |   adicional: 10 registros
+2026-04-29 03:50:11 | INFO     |   adicional_decoracao: 16 registros
+2026-04-29 03:50:11 | INFO     |   recheio_unitario: 19 registros
+2026-04-29 03:50:11 | INFO     |   recheio_exclusivo: 3 registros
+2026-04-29 03:50:11 | INFO     |   produto_fornada: 8 registros
+2026-04-29 03:50:11 | INFO     |   imagem_produto_fornada: 8 registros
+2026-04-29 03:50:11 | INFO     |   imagem_decoracao: 4 registros
+2026-04-29 03:50:11 | INFO     |   fornada: 49 registros
+2026-04-29 03:50:11 | INFO     |   fornada_da_vez: 159 registros
+2026-04-29 03:50:11 | INFO     |   recheio_pedido: 500 registros
+2026-04-29 03:50:11 | INFO     |   bolo: 500 registros
+2026-04-29 03:50:11 | INFO     |   pedido_bolo: 500 registros
+2026-04-29 03:50:11 | INFO     |   pedido_fornada: 200 registros
+2026-04-29 03:50:11 | INFO     |   resumo_pedido: 700 registros
+2026-04-29 03:50:11 | INFO     | 
+--- Validação de KPIs ---
+2026-04-29 03:50:11 | INFO     |   Pedidos Pendentes - Top 5 Massas:
+2026-04-29 03:50:11 | INFO     |     limao_siciliano: 11 pedidos
+2026-04-29 03:50:11 | INFO     |     cacau_expresso: 10 pedidos
+2026-04-29 03:50:11 | INFO     |     morango: 10 pedidos
+2026-04-29 03:50:11 | INFO     |     avela: 9 pedidos
+2026-04-29 03:50:11 | INFO     |     cacau: 5 pedidos
+2026-04-29 03:50:11 | INFO     |   Principais Clientes:
+2026-04-29 03:50:11 | INFO     |     Rafaela Martins: 2 pedidos
+2026-04-29 03:50:11 | INFO     |     Dr. Diogo Da Cruz: 1 pedidos
+2026-04-29 03:50:11 | INFO     |     Giovanna Pastor: 1 pedidos
+2026-04-29 03:50:11 | INFO     |     Melina Pires: 1 pedidos
+2026-04-29 03:50:11 | INFO     |     Amanda Das Neves: 1 pedidos
+2026-04-29 03:50:11 | INFO     | 
+============================================================
+2026-04-29 03:50:11 | INFO     | ✅ ETL CONCLUÍDO COM SUCESSO em 4.5s
+2026-04-29 03:50:11 | INFO     | ============================================================
+2026-04-29 04:23:23 | INFO     | ╔══════════════════════════════════════════════════════════╗
+2026-04-29 04:23:23 | INFO     | ║   ETL PIPELINE (API) — Confeitaria Carambolo              ║
+2026-04-29 04:23:23 | INFO     | ╚══════════════════════════════════════════════════════════╝
+2026-04-29 04:23:23 | INFO     | Início: 2026-04-29 04:23:23
+2026-04-29 04:23:23 | INFO     | Database: teiko@localhost:3306
+2026-04-29 04:23:23 | INFO     | ============================================================
+2026-04-29 04:23:23 | INFO     | FASE 1 — EXTRAÇÃO
+2026-04-29 04:23:23 | INFO     | ============================================================
+2026-04-29 04:23:23 | INFO     |   ✓ massas.csv: 10 linhas x 3 colunas
+2026-04-29 04:23:23 | INFO     |   ✓ coberturas.csv: 6 linhas x 3 colunas
+2026-04-29 04:23:23 | INFO     |   ✓ recheios_unitarios.csv: 19 linhas x 4 colunas
+2026-04-29 04:23:23 | INFO     |   ✓ produtos_fornada.csv: 8 linhas x 5 colunas
+2026-04-29 04:23:23 | INFO     |   ✓ enderecos.csv: 180 linhas x 11 colunas
+2026-04-29 04:23:24 | INFO     |   ✓ usuarios.xlsx: 126 linhas x 8 colunas
+2026-04-29 04:23:24 | INFO     |   ✓ pedidos_bolo.xlsx: 515 linhas x 20 colunas
+2026-04-29 04:23:24 | INFO     |   ✓ pedidos_fornada.xlsx: 206 linhas x 16 colunas
+2026-04-29 04:23:24 | INFO     | 
+Total de fontes extraídas: 8
+2026-04-29 04:23:24 | INFO     | 
+============================================================
+2026-04-29 04:23:24 | INFO     | FASE 2 — TRANSFORMAÇÃO
+2026-04-29 04:23:24 | INFO     | ============================================================
+2026-04-29 04:23:24 | INFO     | 
+--- Transformando catálogos ---
+2026-04-29 04:23:24 | INFO     |   ✓ massa: 10 registros limpos
+2026-04-29 04:23:24 | INFO     |   ✓ cobertura: 6 registros limpos
+2026-04-29 04:23:24 | INFO     |   ✓ recheio_unitario: 19 registros limpos
+2026-04-29 04:23:24 | INFO     |   ✓ produto_fornada: 8 registros limpos
+2026-04-29 04:23:24 | INFO     | 
+--- Gerando dados fixos (decoração, adicionais, recheios exclusivos) ---
+2026-04-29 04:23:24 | INFO     |   ✓ decoracao: 4 registros
+2026-04-29 04:23:24 | INFO     |   ✓ adicional: 10 registros
+2026-04-29 04:23:24 | INFO     |   ✓ adicional_decoracao: 16 registros
+2026-04-29 04:23:24 | INFO     |   ✓ recheio_exclusivo: 3 registros
+2026-04-29 04:23:24 | INFO     |   ✓ imagem_decoracao: 4 registros
+2026-04-29 04:23:24 | INFO     |   ✓ imagem_produto_fornada: 8 registros
+2026-04-29 04:23:24 | INFO     | 
+--- Transformando usuários ---
+2026-04-29 04:23:24 | INFO     |   ⚠ 6 duplicatas removidas de usuarios
+2026-04-29 04:23:24 | INFO     |   ✓ usuario: 120 registros limpos
+2026-04-29 04:23:24 | INFO     | 
+--- Transformando endereços ---
+2026-04-29 04:23:24 | INFO     |   ✓ endereco: 180 registros limpos
+2026-04-29 04:23:24 | INFO     | 
+--- Transformando e decompondo pedidos de bolo ---
+2026-04-29 04:23:24 | INFO     |   ⚠ 15 duplicatas removidas de pedidos_bolo
+2026-04-29 04:23:24 | INFO     |   ✓ recheio_pedido: 500 registros
+2026-04-29 04:23:24 | INFO     |   ✓ bolo: 500 registros
+2026-04-29 04:23:24 | INFO     |   ✓ pedido_bolo: 500 registros
+2026-04-29 04:23:24 | INFO     | 
+--- Transformando e decompondo pedidos de fornada ---
+2026-04-29 04:23:24 | INFO     |   ⚠ 6 duplicatas removidas de pedidos_fornada
+2026-04-29 04:23:25 | INFO     |   ✓ fornada: 49 períodos
+2026-04-29 04:23:25 | INFO     |   ✓ fornada_da_vez: 159 combinações
+2026-04-29 04:23:25 | INFO     |   ✓ pedido_fornada: 200 registros
+2026-04-29 04:23:25 | INFO     | 
+--- Gerando resumo de pedidos ---
+2026-04-29 04:23:25 | INFO     |   ✓ resumo_pedido: 700 registros
+2026-04-29 04:23:25 | INFO     | 
+--- Resumo da transformação ---
+2026-04-29 04:23:25 | INFO     | Total de registros transformados: 2996
+2026-04-29 04:23:25 | INFO     | 
+============================================================
+2026-04-29 04:23:25 | INFO     | FASE 3 — CARGA (MySQL)
+2026-04-29 04:23:25 | INFO     | ============================================================
+2026-04-29 04:23:25 | INFO     | 
+--- Limpando tabelas (TRUNCATE) ---
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE resumo_pedido
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE pedido_fornada
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE pedido_bolo
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE bolo
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE recheio_pedido
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE fornada_da_vez
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE fornada
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE imagem_decoracao
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE imagem_produto_fornada
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE produto_fornada
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE recheio_exclusivo
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE recheio_unitario
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE adicional_decoracao
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE adicional
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE decoracao
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE cobertura
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE massa
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE endereco
+2026-04-29 04:23:26 | INFO     |   ✓ TRUNCATE usuario
+2026-04-29 04:23:26 | INFO     | 
+--- Inserindo dados ---
+2026-04-29 04:23:26 | INFO     |   ✓ usuario: 120 registros carregados
+2026-04-29 04:23:26 | INFO     |   ✓ endereco: 180 registros carregados
+2026-04-29 04:23:26 | INFO     |   ✓ massa: 10 registros carregados
+2026-04-29 04:23:26 | INFO     |   ✓ cobertura: 6 registros carregados
+2026-04-29 04:23:26 | INFO     |   ✓ decoracao: 4 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ adicional: 10 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ adicional_decoracao: 16 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ recheio_unitario: 19 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ recheio_exclusivo: 3 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ produto_fornada: 8 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ imagem_produto_fornada: 8 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ imagem_decoracao: 4 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ fornada: 49 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ fornada_da_vez: 159 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ recheio_pedido: 500 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ bolo: 500 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ pedido_bolo: 500 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ pedido_fornada: 200 registros carregados
+2026-04-29 04:23:27 | INFO     |   ✓ resumo_pedido: 700 registros carregados
+2026-04-29 04:23:27 | INFO     | 
+  ✓ Foreign key checks reabilitados
+2026-04-29 04:23:27 | INFO     | 
+✅ Carga concluída com sucesso!
+2026-04-29 04:23:27 | INFO     | 
+============================================================
+2026-04-29 04:23:27 | INFO     | VALIDAÇÃO PÓS-CARGA
+2026-04-29 04:23:27 | INFO     | ============================================================
+2026-04-29 04:23:27 | INFO     |   usuario: 120 registros
+2026-04-29 04:23:27 | INFO     |   endereco: 180 registros
+2026-04-29 04:23:27 | INFO     |   massa: 10 registros
+2026-04-29 04:23:27 | INFO     |   cobertura: 6 registros
+2026-04-29 04:23:27 | INFO     |   decoracao: 4 registros
+2026-04-29 04:23:27 | INFO     |   adicional: 10 registros
+2026-04-29 04:23:27 | INFO     |   adicional_decoracao: 16 registros
+2026-04-29 04:23:27 | INFO     |   recheio_unitario: 19 registros
+2026-04-29 04:23:27 | INFO     |   recheio_exclusivo: 3 registros
+2026-04-29 04:23:27 | INFO     |   produto_fornada: 8 registros
+2026-04-29 04:23:27 | INFO     |   imagem_produto_fornada: 8 registros
+2026-04-29 04:23:27 | INFO     |   imagem_decoracao: 4 registros
+2026-04-29 04:23:27 | INFO     |   fornada: 49 registros
+2026-04-29 04:23:27 | INFO     |   fornada_da_vez: 159 registros
+2026-04-29 04:23:27 | INFO     |   recheio_pedido: 500 registros
+2026-04-29 04:23:27 | INFO     |   bolo: 500 registros
+2026-04-29 04:23:27 | INFO     |   pedido_bolo: 500 registros
+2026-04-29 04:23:27 | INFO     |   pedido_fornada: 200 registros
+2026-04-29 04:23:27 | INFO     |   resumo_pedido: 700 registros
+2026-04-29 04:23:27 | INFO     | 
+--- Validação de KPIs ---
+2026-04-29 04:23:27 | INFO     |   Pedidos Pendentes - Top 5 Massas:
+2026-04-29 04:23:27 | INFO     |     limao_siciliano: 11 pedidos
+2026-04-29 04:23:27 | INFO     |     cacau_expresso: 10 pedidos
+2026-04-29 04:23:27 | INFO     |     morango: 10 pedidos
+2026-04-29 04:23:27 | INFO     |     avela: 9 pedidos
+2026-04-29 04:23:27 | INFO     |     cacau: 5 pedidos
+2026-04-29 04:23:27 | INFO     |   Principais Clientes:
+2026-04-29 04:23:27 | INFO     |     Rafaela Martins: 2 pedidos
+2026-04-29 04:23:27 | INFO     |     Dr. Diogo Da Cruz: 1 pedidos
+2026-04-29 04:23:27 | INFO     |     Giovanna Pastor: 1 pedidos
+2026-04-29 04:23:27 | INFO     |     Melina Pires: 1 pedidos
+2026-04-29 04:23:27 | INFO     |     Amanda Das Neves: 1 pedidos
+2026-04-29 04:23:27 | INFO     | 
+============================================================
+2026-04-29 04:23:27 | INFO     | ✅ ETL CONCLUÍDO COM SUCESSO em 4.4s
+2026-04-29 04:23:27 | INFO     | ============================================================

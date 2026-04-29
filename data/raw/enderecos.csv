@@ -1,0 +1,181 @@
+nome;cep;estado;cidade;bairro;logradouro;numero;complemento;referencia;usuario_id;is_ativo
+Trabalho;33701330;SP;Guarulhos;Mooca;Rua Rodrigues;122;;Em frente à farmácia;36;1
+Trabalho;12581-780;SP;São Paulo;Pinheiros;Rua Silveira;3902;;Em frente à farmácia;42;1
+Casa;27864620;SP;Santos;Tatuapé;Rua Sousa;2471;Casa 2;;76;1
+Outro;88478670;SP;Campinas;Campo Belo;Rua Sousa;603;;Perto da praça;8;1
+Casa;34300-670;SP;São Paulo;Liberdade;Rua Rios;3121;Bloco A;Perto da praça;78;1
+Outro;92826-190;SP;Guarulhos;Vila Prudente;Rua Costa;1762;Apto 221;;59;1
+Outro;65538-470;SP;São Paulo;Liberdade;Rua Fonseca;2089;;Próximo ao mercado;53;1
+;24948-510;SP;Campinas;Mooca;Rua Lopes;4558;Bloco A;Em frente à farmácia;9;1
+;64006860;RJ;Guarulhos;Brooklin;Rua Azevedo;422;;Em frente à farmácia;72;1
+Casa;67611-060;SP;Santos;Perdizes;Rua Rios;4557;;Perto da praça;40;1
+Outro;47058260;MG;Santos;São Miguel;Rua Farias;4561;Bloco A;Perto da praça;74;1
+Trabalho;39552790;SP;São Paulo;Mooca;Rua Pinto;4640;Apto 337;;4;1
+Casa;15020-930;SP;São Paulo;Consolação;Rua Dias;2658;Bloco A;Em frente à farmácia;19;1
+Casa;18611590;SP;São Paulo;Campo Belo;Rua Ribeiro;3474;Bloco A;Próximo ao mercado;11;1
+;54752-200;SP;Campinas;Penha;Rua Campos;3987;Casa 2;Perto da praça;54;1
+;46124-040;SP;São Paulo;Mooca;Rua Silveira;2094;;;6;1
+Outro;91497-640;SP;Campinas;Tatuapé;Rua da Rosa;4578;Casa 2;Perto da praça;1;1
+;75058820;SP;São Paulo;Liberdade;Rua Montenegro;4717;Bloco A;Próximo ao mercado;10;1
+;78432960;MG;São Paulo;São Miguel;Rua das Neves;3770;Casa 2;Perto da praça;91;1
+;81558-640;SP;São Paulo;Vila Madalena;Rua Rios;2542;;;12;1
+;37540780;SP;Santos;Perdizes;Rua Jesus;1210;;;43;1
+Casa;42321770;SP;São Paulo;Butantã;Rua Duarte;3801;Bloco A;Em frente à farmácia;33;1
+Trabalho;62958-840;SP;São Paulo;Consolação;Rua Guerra;2251;;Perto da praça;58;1
+Outro;22153170;SP;Santos;Pinheiros;Rua Sampaio;740;Bloco A;Em frente à farmácia;65;1
+;85815940;RJ;Campinas;Liberdade;Rua da Rocha;4957;Bloco A;;50;1
+Trabalho;83811050;SP;Campinas;Bela Vista;Rua Novaes;2030;Apto 363;Próximo ao mercado;8;1
+Casa;95646-240;RJ;São Paulo;Liberdade;Rua Cardoso;4898;Casa 2;Perto da praça;68;1
+Outro;64010-960;SP;Campinas;São Miguel;Rua Correia;1232;;Em frente à farmácia;9;1
+Trabalho;33179-380;SP;Campinas;Mooca;Rua Leão;4875;;Perto da praça;85;1
+Trabalho;71716580;SP;Santos;Tatuapé;Rua Rios;766;Casa 2;Próximo ao mercado;72;1
+Trabalho;69280-180;MG;São Paulo;Butantã;Rua Garcia;1573;;;66;1
+;58468640;SP;Campinas;Tatuapé;Rua Rocha;310;;Em frente à farmácia;10;1
+Casa;71721-570;SP;Campinas;Itaim Bibi;Rua Souza;3586;Apto 23;Perto da praça;17;1
+Outro;48919920;SP;Santos;Santana;Rua Cavalcanti;4375;;Próximo ao mercado;87;1
+Outro;41783760;SP;São Paulo;Tatuapé;Rua Pimenta;3430;;;116;1
+Trabalho;32678-930;SP;São Paulo;Vila Mariana;Rua Nunes;4227;;Perto da praça;103;1
+Outro;36262790;SP;São Paulo;Santana;Rua da Rosa;3696;;;11;1
+Trabalho;18724-050;MG;São Paulo;Centro;Rua Guerra;2611;;Perto da praça;54;1
+;33921-400;RJ;Campinas;Mooca;Rua Novaes;3843;Bloco A;;102;1
+Trabalho;22980-190;SP;Guarulhos;São Miguel;Rua Abreu;4324;;Perto da praça;116;1
+;59341-240;SP;Campinas;Pinheiros;Rua da Rosa;909;Apto 429;Em frente à farmácia;31;1
+Casa;12696470;SP;São Paulo;Perdizes;Rua da Paz;1971;Apto 293;;69;1
+Trabalho;24025-360;SP;São Paulo;Tatuapé;Rua Costela;4540;Apto 11;Próximo ao mercado;86;1
+Trabalho;73383820;SP;São Paulo;Santana;Rua Lopes;850;Bloco A;Perto da praça;6;1
+Trabalho;17263600;SP;Santos;Campo Belo;Rua Viana;3921;;;18;1
+Trabalho;84980-370;SP;Guarulhos;Liberdade;Rua Pacheco;2541;Apto 264;Em frente à farmácia;9;1
+Casa;51500-370;RJ;São Paulo;Liberdade;Rua Pereira;2239;;Próximo ao mercado;61;1
+Outro;75537610;SP;Osasco;Butantã;Rua Rezende;4076;Bloco A;Perto da praça;114;1
+Outro;23537-440;SP;Santos;Vila Prudente;Rua Duarte;2407;;;103;1
+Outro;58433130;SP;Campinas;Perdizes;Rua Martins;3663;Casa 2;Perto da praça;42;1
+;81262-810;SP;São Paulo;Itaim Bibi;Rua Macedo;256;Bloco A;Próximo ao mercado;79;1
+Casa;30680680;SP;São Paulo;Penha;Rua Macedo;266;;Próximo ao mercado;5;1
+;70954540;SP;São Paulo;Lapa;Rua Rocha;2045;;;48;1
+Outro;40485110;SP;Santos;Campo Belo;Rua Cunha;1758;;Próximo ao mercado;95;1
+;30091380;RJ;São Paulo;Pinheiros;Rua Moraes;2619;;;26;1
+Trabalho;98822970;SP;Guarulhos;Itaim Bibi;Rua Melo;2962;;;71;1
+Outro;32752-420;SP;São Paulo;Vila Prudente;Rua Vieira;1064;;;26;1
+Outro;75237340;SP;Santos;Pinheiros;Rua Vieira;1027;;;40;1
+Trabalho;86326-960;RJ;São Paulo;Penha;Rua Sousa;1491;;Próximo ao mercado;58;1
+;19078510;SP;São Paulo;Santana;Rua Cavalcante;2835;Bloco A;Perto da praça;65;1
+Casa;22922560;SP;São Paulo;Consolação;Rua Ribeiro;4371;Bloco A;;109;1
+Trabalho;35261750;SP;Santos;Centro;Rua Barros;666;Casa 2;Em frente à farmácia;76;1
+Outro;44537850;SP;Guarulhos;Vila Prudente;Rua da Paz;2373;;Próximo ao mercado;34;1
+Outro;76533-040;SP;São Paulo;Butantã;Rua Moraes;3805;;Em frente à farmácia;32;1
+Trabalho;61218820;RJ;Osasco;Mooca;Rua Ribeiro;3036;Bloco A;;19;1
+;49604-770;SP;São Paulo;Consolação;Rua Porto;3147;Bloco A;Próximo ao mercado;41;1
+Trabalho;36168330;SP;São Paulo;Itaim Bibi;Rua Pinto;4082;Apto 264;Próximo ao mercado;32;1
+;60555-090;SP;São Paulo;Santana;Rua Farias;1763;;;113;1
+Outro;56095-060;SP;São Paulo;Mooca;Rua Borges;2167;;Próximo ao mercado;7;1
+;17414100;SP;São Paulo;Pinheiros;Rua Sá;3165;Apto 259;Em frente à farmácia;47;1
+;29461-310;SP;São Paulo;Perdizes;Rua da Costa;1182;Bloco A;Em frente à farmácia;36;1
+;91930-410;SP;Santos;Tatuapé;Rua Rocha;3744;Bloco A;Em frente à farmácia;52;1
+Trabalho;63739-530;MG;Campinas;Consolação;Rua das Neves;4864;Bloco A;Em frente à farmácia;18;1
+Trabalho;90257250;SP;São Paulo;Vila Mariana;Rua Câmara;3413;;;69;1
+Casa;87752710;SP;São Paulo;São Miguel;Rua Costa;3115;Casa 2;;77;1
+;28001950;SP;São Paulo;Jardim Paulista;Rua Casa Grande;3362;Bloco A;Próximo ao mercado;5;1
+Casa;20207220;SP;Osasco;Butantã;Rua Alves;4305;;;112;1
+Trabalho;97343500;RJ;Campinas;Lapa;Rua Aparecida;4998;;;59;1
+Trabalho;58902300;SP;Campinas;Butantã;Rua da Cruz;2598;;Em frente à farmácia;36;1
+;54802940;SP;Guarulhos;Vila Madalena;Rua Melo;2828;;Perto da praça;120;1
+;57129-780;SP;São Paulo;Butantã;Rua Pimenta;1753;Bloco A;Perto da praça;6;1
+;54501400;SP;São Paulo;Tatuapé;Rua Vargas;1849;;;120;1
+Outro;77713-380;SP;São Paulo;Vila Prudente;Rua Barbosa;1294;Casa 2;Próximo ao mercado;13;1
+Trabalho;42677-740;SP;Guarulhos;Pinheiros;Rua Marques;4704;Bloco A;;62;1
+Casa;38684270;SP;Santos;Butantã;Rua Leão;1527;Casa 2;Perto da praça;117;1
+Trabalho;16130090;SP;Osasco;Consolação;Rua Pires;3723;Bloco A;Em frente à farmácia;113;1
+Outro;31988-710;RJ;São Paulo;Campo Belo;Rua Oliveira;2108;;;64;1
+Trabalho;65238090;SP;São Paulo;Vila Madalena;Rua Correia;3504;;;95;1
+Casa;25621890;MG;São Paulo;Vila Madalena;Rua Silva;1930;;Perto da praça;52;1
+Trabalho;11872670;SP;São Paulo;Consolação;Rua Sampaio;1309;Casa 2;Em frente à farmácia;39;1
+;60957060;MG;São Paulo;Santana;Rua Gomes;1796;;Próximo ao mercado;119;1
+Trabalho;84547650;SP;São Paulo;Vila Prudente;Rua Monteiro;1790;;Em frente à farmácia;20;1
+Outro;23415380;SP;Guarulhos;Vila Mariana;Rua Guerra;506;Bloco A;Em frente à farmácia;112;1
+Casa;97921-530;SP;São Paulo;Jardim Paulista;Rua da Cruz;4778;;Em frente à farmácia;26;1
+Casa;19114640;SP;São Paulo;Campo Belo;Rua Casa Grande;2525;;Próximo ao mercado;58;1
+Casa;10497630;SP;São Paulo;Pinheiros;Rua Rezende;4434;;Próximo ao mercado;33;1
+Casa;57034180;SP;Osasco;Brooklin;Rua Sales;3068;Apto 457;Próximo ao mercado;5;1
+;71843840;SP;São Paulo;Perdizes;Rua Abreu;972;Bloco A;Próximo ao mercado;112;1
+Casa;30867450;SP;Osasco;Campo Belo;Rua Sá;4461;Bloco A;Próximo ao mercado;68;1
+Outro;47622-530;SP;Guarulhos;Vila Mariana;Rua Vargas;264;Casa 2;Próximo ao mercado;106;1
+Casa;12562-460;SP;São Paulo;Bela Vista;Rua Caldeira;2005;;Próximo ao mercado;79;1
+Casa;48395520;SP;São Paulo;Consolação;Rua Vasconcelos;1919;Casa 2;Em frente à farmácia;57;1
+Trabalho;62532420;MG;São Paulo;Brooklin;Rua Lima;2462;;Em frente à farmácia;41;1
+Outro;38696410;SP;São Paulo;Vila Madalena;Rua Câmara;4297;Casa 2;Próximo ao mercado;76;1
+Outro;34443-070;SP;São Paulo;Santana;Rua Cavalcanti;2464;Casa 2;;53;1
+;85869360;MG;São Paulo;Mooca;Rua Sampaio;3182;;;104;1
+Outro;22959440;SP;Campinas;Jardim Paulista;Rua Moreira;423;Apto 138;Em frente à farmácia;43;1
+;16478-940;SP;Campinas;Vila Prudente;Rua Martins;1778;;Perto da praça;78;1
+Casa;12512160;SP;Osasco;Butantã;Rua Aragão;1988;Bloco A;;39;1
+Trabalho;49215650;SP;São Paulo;Perdizes;Rua Novais;2527;;Em frente à farmácia;51;1
+;91474770;SP;Santos;Liberdade;Rua da Cruz;1665;;Próximo ao mercado;113;1
+Casa;46257-590;SP;São Paulo;Brooklin;Rua Campos;2419;;Perto da praça;6;1
+Casa;72235830;SP;Campinas;Lapa;Rua Marques;4003;Casa 2;Próximo ao mercado;30;1
+Trabalho;37567-500;SP;São Paulo;Vila Prudente;Rua Carvalho;482;;;59;1
+;17947820;RJ;São Paulo;Mooca;Rua Martins;75;Bloco A;Próximo ao mercado;105;1
+Outro;19906320;SP;São Paulo;Brooklin;Rua Rios;98;Bloco A;Perto da praça;48;1
+Outro;56970170;RJ;São Paulo;Vila Mariana;Rua Moura;4296;;;69;1
+Trabalho;96252-580;SP;São Paulo;Vila Madalena;Rua Novais;3761;;;80;1
+;23206-690;SP;São Paulo;Bela Vista;Rua Peixoto;78;;;39;1
+Trabalho;81096600;RJ;São Paulo;Tatuapé;Rua Dias;349;;Em frente à farmácia;64;1
+;54410470;SP;São Paulo;Bela Vista;Rua Sá;1470;;;61;1
+Outro;33627700;SP;São Paulo;Penha;Rua Macedo;3188;Bloco A;Perto da praça;27;1
+;32928090;MG;São Paulo;Brooklin;Rua Pimenta;1902;;Perto da praça;50;1
+Trabalho;74999-920;SP;Osasco;Butantã;Rua Silveira;1869;Bloco A;Próximo ao mercado;78;1
+Outro;40436-960;SP;Santos;Pinheiros;Rua Montenegro;673;;Próximo ao mercado;56;1
+Outro;35277-570;SP;São Paulo;Consolação;Rua Lima;3644;;;92;1
+Outro;24301910;SP;São Paulo;Centro;Rua Novaes;735;Bloco A;;17;1
+Outro;63158-840;SP;Santos;Vila Prudente;Rua Machado;1989;Bloco A;;77;1
+Casa;72371-730;SP;São Paulo;Itaim Bibi;Rua Castro;3561;Apto 142;Perto da praça;88;1
+Trabalho;22603690;SP;São Paulo;São Miguel;Rua Souza;1602;;;62;1
+Outro;11109-710;SP;Santos;Liberdade;Rua Melo;3607;Apto 172;Em frente à farmácia;39;1
+Casa;59223280;SP;São Paulo;Liberdade;Rua Machado;2388;Casa 2;Próximo ao mercado;18;1
+Outro;49713-330;SP;São Paulo;Penha;Rua da Luz;1637;Bloco A;;74;1
+Outro;14409750;SP;Santos;Pinheiros;Rua Sá;3352;Apto 345;;88;1
+Trabalho;59612470;SP;Santos;Pinheiros;Rua da Cruz;3679;Apto 307;Em frente à farmácia;82;1
+Outro;97555180;SP;São Paulo;Vila Prudente;Rua Porto;4865;;;52;1
+Trabalho;50676-730;SP;São Paulo;Vila Madalena;Rua da Mota;2717;Apto 495;;99;1
+Casa;26152640;SP;São Paulo;Penha;Rua Vargas;1811;;Próximo ao mercado;2;1
+Trabalho;91991540;SP;São Paulo;Pinheiros;Rua Vasconcelos;951;Casa 2;;60;1
+Outro;61103510;SP;São Paulo;Vila Mariana;Rua Moreira;3590;Casa 2;Próximo ao mercado;45;1
+;21003070;SP;Santos;Vila Mariana;Rua Mendonça;1347;Casa 2;;41;1
+Casa;38585-650;SP;São Paulo;Vila Madalena;Rua Pires;1512;Casa 2;Próximo ao mercado;67;1
+Casa;14787550;SP;São Paulo;Jardim Paulista;Rua da Costa;1686;Casa 2;;51;1
+Casa;26678-180;SP;São Paulo;Butantã;Rua da Mota;4324;Casa 2;Perto da praça;74;1
+Outro;73676250;SP;Santos;São Miguel;Rua Macedo;1414;Casa 2;Perto da praça;77;1
+Casa;23886-880;SP;São Paulo;Perdizes;Rua Barbosa;1159;Apto 262;Próximo ao mercado;118;1
+Outro;32585880;SP;São Paulo;Itaim Bibi;Rua Silva;4546;Apto 86;Perto da praça;77;1
+Outro;40653220;RJ;Osasco;Butantã;Rua da Paz;1119;Apto 100;Em frente à farmácia;18;1
+Outro;91094180;RJ;São Paulo;Pinheiros;Rua da Costa;4632;;Perto da praça;65;1
+Trabalho;55032-300;SP;Campinas;Butantã;Rua da Mata;4504;;Em frente à farmácia;5;1
+Trabalho;53897930;SP;Santos;Campo Belo;Rua Farias;4476;Apto 112;;15;1
+;50553040;SP;Santos;Campo Belo;Rua Dias;962;;;95;1
+Outro;67448-810;SP;São Paulo;Jardim Paulista;Rua Nogueira;487;;Em frente à farmácia;104;1
+Trabalho;98271720;SP;São Paulo;Tatuapé;Rua Barros;781;Apto 70;;36;1
+Casa;30787-180;SP;Santos;Vila Madalena;Rua Carvalho;4010;Bloco A;Perto da praça;36;1
+Outro;77863-840;SP;Santos;Vila Madalena;Rua Cassiano;4224;;Perto da praça;81;1
+;89963350;RJ;São Paulo;Campo Belo;Rua da Conceição;2935;;Em frente à farmácia;59;1
+Outro;45689910;SP;São Paulo;Consolação;Rua Gomes;2767;Bloco A;;51;1
+Trabalho;89518070;SP;São Paulo;Campo Belo;Rua Sales;134;;Próximo ao mercado;73;1
+Outro;10119-810;SP;São Paulo;Consolação;Rua Cassiano;1303;;;59;1
+;69052-560;RJ;São Paulo;Vila Madalena;Rua Santos;2503;Casa 2;;84;1
+;24947-200;SP;São Paulo;Santana;Rua Cunha;4256;Apto 349;;55;1
+;66298360;SP;São Paulo;Pinheiros;Rua Azevedo;1876;;;2;1
+Trabalho;61333-760;SP;Santos;Mooca;Rua Leão;1171;Bloco A;Em frente à farmácia;14;1
+Trabalho;36884500;SP;São Paulo;Brooklin;Rua Jesus;3625;;;2;1
+;26461430;SP;Osasco;Liberdade;Rua Farias;1146;;;115;1
+;56687970;SP;São Paulo;Tatuapé;Rua Nogueira;4972;;Próximo ao mercado;32;1
+Casa;18948020;SP;São Paulo;São Miguel;Rua Martins;582;;Perto da praça;38;1
+Outro;61851350;SP;São Paulo;Itaim Bibi;Rua Leão;3859;;;120;1
+Trabalho;21060-140;MG;Guarulhos;Vila Madalena;Rua Araújo;4151;Casa 2;Em frente à farmácia;76;1
+Outro;78064-330;SP;Campinas;Lapa;Rua Costela;685;;Em frente à farmácia;99;1
+Casa;43299970;SP;Campinas;Pinheiros;Rua Leão;2541;Apto 358;;118;1
+Outro;50050-880;SP;São Paulo;Itaim Bibi;Rua Gomes;979;Casa 2;;8;1
+Outro;11851670;SP;Santos;Lapa;Rua Vargas;1368;;Perto da praça;90;1
+;29347-890;SP;São Paulo;Lapa;Rua Pacheco;4724;;Próximo ao mercado;94;1
+;93683680;SP;São Paulo;Lapa;Rua Sampaio;843;Bloco A;;59;1
+;93360020;SP;São Paulo;Perdizes;Rua Almeida;3138;;;30;1
+Outro;15795-660;SP;Guarulhos;Liberdade;Rua Teixeira;2223;;Em frente à farmácia;120;1
+;29565-140;RJ;Osasco;Vila Madalena;Rua Oliveira;565;Apto 450;Perto da praça;48;1
+;60903350;SP;São Paulo;Penha;Rua Garcia;2490;Bloco A;;100;1

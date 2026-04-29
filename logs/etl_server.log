@@ -1,0 +1,21 @@
+2026-04-29 03:28:53 | INFO     | Iniciando ETL API em 0.0.0.0:8001
+2026-04-29 03:50:07 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\massas.csv (204 bytes)
+2026-04-29 03:50:07 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\coberturas.csv (267 bytes)
+2026-04-29 03:50:07 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\recheios_unitarios.csv (1990 bytes)
+2026-04-29 03:50:07 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\produtos_fornada.csv (528 bytes)
+2026-04-29 03:50:07 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\enderecos.csv (14042 bytes)
+2026-04-29 03:50:07 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\usuarios.xlsx (12061 bytes)
+2026-04-29 03:50:07 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\pedidos_bolo.xlsx (70025 bytes)
+2026-04-29 03:50:07 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\pedidos_fornada.xlsx (25826 bytes)
+2026-04-29 03:50:07 | INFO     | Iniciando ETL com 8 arquivo(s)...
+2026-04-29 04:11:43 | INFO     | Iniciando ETL API em 0.0.0.0:8001
+2026-04-29 04:21:07 | INFO     | Iniciando ETL API em 0.0.0.0:8001
+2026-04-29 04:23:23 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\coberturas.csv (267 bytes)
+2026-04-29 04:23:23 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\enderecos.csv (14042 bytes)
+2026-04-29 04:23:23 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\massas.csv (204 bytes)
+2026-04-29 04:23:23 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\pedidos_bolo.xlsx (70025 bytes)
+2026-04-29 04:23:23 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\pedidos_fornada.xlsx (25826 bytes)
+2026-04-29 04:23:23 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\produtos_fornada.csv (528 bytes)
+2026-04-29 04:23:23 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\recheios_unitarios.csv (1990 bytes)
+2026-04-29 04:23:23 | INFO     | Arquivo salvo: C:\Users\gosta\OneDrive\Área de Trabalho\Teiko\ScriptPythonLeituraArquivos\data\raw\usuarios.xlsx (12061 bytes)
+2026-04-29 04:23:23 | INFO     | Iniciando ETL com 8 arquivo(s)...
